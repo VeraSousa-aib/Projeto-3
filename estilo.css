@@ -1,0 +1,10 @@
+/* Define a cor de fundo da página e a cor geral do texto */
+body {
+    background-color: #f0f4f8;
+    color: #1e293b;
+}
+
+/* Muda apenas a fonte do título principal para sans-serif */
+h1 {
+    font-family: sans-serif;
+}

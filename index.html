@@ -1,0 +1,41 @@
+<!-- Define que este documento é uma página web em HTML5 -->
+<!DOCTYPE html>
+
+<!-- Inicia o código HTML e define o idioma para Português de Portugal -->
+<html lang="pt-PT">
+
+<!-- Inicia a secção de configuração da página (não visível no ecrã) -->
+<head>
+
+    <!-- Define a codificação de caracteres para aceitar acentos e cedilhas -->
+    <meta charset="UTF-8">
+
+    <!-- Define o título que aparece no separador do navegador -->
+    <title>Classificação do Teste</title>
+
+    <!-- Liga este documento HTML ao ficheiro de estilos CSS externo -->
+    <link rel="stylesheet" href="estilo.css">
+
+<!-- Fecha a secção de configuração -->
+</head>
+
+<!-- Inicia o corpo da página (tudo o que aparece visível no ecrã) -->
+<body>
+
+    <!-- Mostra o título principal da página em letras grandes -->
+    <h1>Classificação do Teste</h1>
+
+    <!-- Mostra um parágrafo com as instruções e o resultado -->
+    <p id="resultado">Insere a nota do teste (0 a 20):</p>
+
+    <!-- Cria uma caixa para escrever a nota e chama a função avaliarNota() ao premir Enter -->
+    <input type="number" id="campoNota" placeholder="0 a 20" onchange="avaliarNota()">
+
+    <!-- Liga este documento HTML ao ficheiro de código JavaScript externo -->
+    <script src="script.js"></script>
+
+<!-- Fecha o corpo visível da página -->
+</body>
+
+<!-- Fecha o documento HTML -->
+</html>
